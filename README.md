@@ -5,7 +5,6 @@
   To generate design of low pass FIR digital filter using SCILAB 
 
 # APPARATUS REQUIRED: 
-
   PC Installed with SCILAB 
 
 # PROGRAM for LPF,HPF,BPF, BSF
